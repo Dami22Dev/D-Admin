@@ -1,0 +1,8 @@
+name: D-Admin
+version: 1.0
+main: de.dami22.dAdmin.DAdmin
+api-version: 1.21
+commands:
+  admin:
+    description: Hauptbefehl für DAdmin
+    permission: dadmin.use

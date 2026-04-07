@@ -1,0 +1,102 @@
+#   _____          _______ _______ _    _ _____ _____ ____   _____
+#  |  __ \        / ____|__   __| |  | |  __ \_   _/ __ \ / ____|
+#  | |  | |______| (___    | |  | |  | | |  | || || |  | | (___
+#  | |  | |______|\___ \   | |  | |  | | |  | || || |  | |\___ \
+#  | |__| |      ____) |  | |  | |__| | |__| |_| || |__| |____) |
+#  |_____/      |_____/   |_|   \____/|_____/_____\____/|_____/
+#
+
+prefix: "&#FFD700&lADMIN &8» "
+
+gui:
+  main-title: "&#FFD700&lADMIN PANEL"
+
+  button-ban-name: "&#FF0000&lBAN"
+  button-ban-lore: "&7Spieler dauerhaft bannen"
+  button-kick-name: "&#FF5300&lKICK"
+  button-kick-lore: "&7Spieler vom Server werfen"
+  button-op-name: "&#00FFCB&lOP"
+  button-op-lore: "&7Rechte verwalten"
+  button-inv-name: "&#00FF3B&lINVENTARE"
+  button-inv-lore: "&7In das Inventar schauen"
+  button-tp-name: "&#00CBFF&lTELEPORT"
+  button-tp-lore: "&7Zum Spieler teleportieren"
+  button-give-name: "&#7CFAFF&lGIVE"
+  button-give-lore: "&7Items aus Katalog geben"
+  button-freeze-name: "&#495DFF&lFREEZE"
+  button-freeze-lore: "&7Spieler einfrieren oder tauen"
+  button-mute-name: "&#FF69B4&lMUTE"
+  button-mute-lore: "&7Chat eines Spielers sperren"
+  button-vanish-name: "&#BF00FF&lVANISH"
+  button-vanish-lore: "&7Dich für normale Spieler unsichtbar machen"
+
+  banlist-title: "&#FF0000&lBANLISTE"
+  ban-list-button-name: "&#FF0000&lBANLISTE"
+  ban-list-button-lore:
+    - "&7Klicke hier, um alle"
+    - "&7gebannten Spieler zu sehen."
+  ban-entry-lore:
+    - "&7Grund: &f%reason%"
+    - "&7Von: &f%source%"
+    - "&7Bis: &f%expiry%"
+    - ""
+    - "&aKlicke zum Entbannen"
+  banlist-back-button: "&c&#FF0000&l« ZURÜCK ZUM MENÜ"
+  unban-button-lore: "&aKlicke zum Entbannen"
+
+  player-select-title: "&8Wähle: %action%"
+  player-selection-lore:
+    - "&8&m-----------------"
+    - "&7Ziel: &e%target%"
+    - "&7Klicke zum Ausführen!"
+    - "&8&m-----------------"
+
+  player-search-button-name: "&#FFD700&lSPIELER SUCHEN"
+  player-search-button-lore: "&7Klicke, um Namen einzugeben"
+
+  catalog-title: "&8Katalog: %target% &8(S.%page%)"
+  item-lore:
+    - "&7Linksklick zum Geben"
+  search-button: "&#F1FF00&lITEM SUCHE"
+
+  back-button: "&c&#FF0000&l« ZURÜCK ZUM MENÜ"
+  main-menu-button: "&#FF0000&l« HAUPTMENÜ"
+  next-page: "&bS.%page% »"
+  prev-page: "&b« S.%page%"
+
+messages:
+  no-permission: "&cKeine Rechte!"
+  reload: "&aKonfiguration erfolgreich neu geladen!"
+
+  op-given: "&aDu hast &e%target% &aOP gegeben."
+  op-removed: "&cDu hast &e%target% &cOP entzogen."
+
+  give-success: "&aDu hast &e%target% &a%amount%x &f%item% &agegeben."
+  invalid-number: "&cFehler: Bitte gib eine gültige Zahl ein!"
+
+  ban-success: "&a%target% &awurde erfolgreich gebannt."
+  ban-screen: "&cDu wurdest gebannt!\n&7Grund: &f%reason%"
+  unban-success: "&aDer Spieler &e%target% &awurde erfolgreich entbannt."
+  invalid-time-format: "&cUngültiges Zeitformat! Nutze &es&c, &em&c, &eh&c, &ed&c, &ew &coder &e'perm'&c."
+
+  freeze-on: "&b%target% &bwurde eingefroren."
+  freeze-off: "&a%target% &aist wieder frei."
+  freeze-message: "&c&lDU WURDEST EINGEFROREN!"
+
+  mute-on: "&c%target% &cwurde gemutet."
+  mute-off: "&a%target% &awurde entmutet."
+  mute-on-target: "&cDu wurdest gemutet. Du kannst nicht mehr schreiben."
+  mute-off-target: "&aDu wurdest entmutet. Du kannst wieder schreiben."
+  muted: "&cDu bist gemutet und kannst nicht schreiben!"
+
+  vanish-on: "&7Du bist jetzt &5unsichtbar&7. Normale Spieler sehen dich nicht mehr."
+  vanish-off: "&aDu bist jetzt wieder &fsichtbar&a."
+
+  tp-success: "&7Teleportiert zu &e%target%&7."
+  kick-screen: "&cDu wurdest gekickt."
+
+  enter-search: "&7Gib den Item-Namen ein:"
+  enter-player-search: "&7Gib den Spieler-Namen ein:"
+  enter-amount: "&7Menge für &f%item%&7:"
+  enter-ban-reason: "&7Ban-Grund:"
+  enter-ban-time: "&7Bitte gib die Dauer ein &e(z.B. 2s, 5m, 3h, 1d, 2w) &7oder &e'perm'&7:"
